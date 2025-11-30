@@ -1,0 +1,148 @@
+html, body {
+margin:0; padding:0;
+}
+
+body {
+line-height:normal;
+background:#fff;
+color:#000;
+font-family:arial;
+font-size:7pt;
+}
+
+.tablemain .rowmain .colmain {
+padding-top:0.2cm;
+}
+
+.tablemain .rowmain:last-child .colmain {
+padding-bottom:0.2cm;
+}
+
+.depan, .belakang {
+width:5.05cm;
+height:8.05cm;
+background-color:#d6dfe9;
+overflow:hidden;
+margin:0 0.03cm;
+
+-moz-border-radius:3%;
+-o-border-radius:3%;
+-webkit-border-radius:3%;
+border-radius:3%;
+}
+
+.batas {
+height:100px;
+width:1px;
+background:black;
+}
+
+/* START -- DEPAN */
+.header {
+height:1.95cm;
+background-color:#0054b1;
+padding-top:0.30cm;
+}
+
+.lobang {
+width:1.29cm;
+height:0.3cm;
+border:1px solid #aaa;
+margin:0 auto;
+
+-moz-border-radius:0.2cm;
+-o-border-radius:0.2cm;
+-webkit-border-radius:0.2cm;
+border-radius:0.2cm;
+}
+
+.logo {
+text-align:center;
+color:#fff;
+font-size:26pt;
+margin-top:0.08cm;
+}
+
+.logo .tagline-logo {
+width:80%;
+margin:0.0cm auto 0 auto;
+padding-top:0.1cm;
+border-top:0.02cm solid #fff;
+font-size:5pt;
+text-transform:uppercase;
+line-height:normal;
+}
+
+.photo {
+width:2.5cm;
+height:3.53cm;
+border:0.04cm solid #000;
+margin:0.30cm auto 0 auto;
+overflow:hidden;
+
+-moz-border-radius:0.18cm;
+-o-border-radius:0.18cm;
+-webkit-border-radius:0.18cm;
+border-radius:0.18cm;
+}
+
+.photo img {
+width:2.5cm;
+height:3.53cm;
+}
+
+.nama {
+margin:0.05cm auto;
+height:1.12cm;
+}
+
+.nama tr td {
+font-size:10pt;
+text-transform:uppercase;
+text-align:center;
+font-weight:bold;
+line-height:normal;
+}
+
+.kode-karyawan {
+font-size:12pt;
+text-align:center;
+}
+/* END -- DEPAN */
+
+
+/* START -- BELAKANG */
+.belakang .header {
+background:none;
+height:0.5cm;
+}
+
+.belakang .wrapper {
+padding:0 0.2cm;
+}
+
+.belakang ul, .belakang ol, .belakang li {
+margin:0; padding:0;
+}
+
+.belakang li {
+margin-left:0.2cm;
+text-align:justify;
+}
+
+.ketentuan {
+font-size:0.70em;
+line-height:normal;
+}
+
+.ketentuan h2 {
+margin:0; padding:0;
+text-align:center;
+margin-bottom:0.1cm;
+}
+
+.barcode {
+margin-top:0.2cm;
+}
+
+/* END -- BELAKANG */

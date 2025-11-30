@@ -1,0 +1,4 @@
+30-03-2016
+- di cetak rekap penggajian, hanya menampilkan orang2 yang gajian saja. ada rekap per karyawan, dan per divisi.
+- tambah fitur di karyawan untuk mempermudah perubahan divisi. (tambah cmb di view karyawan, tombol aktif / tidak aktif)
+
